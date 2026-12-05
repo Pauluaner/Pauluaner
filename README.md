@@ -1,126 +1,50 @@
-## Hi there 👋
 
-<!--
-**Pauluaner/Pauluaner** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Paul 👋
 
-Here are some ideas to get you started:
+**Electrical Engineering Student · Germany**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently studying Electrical Engineering at Esslingen University of Applied Sciences. I'm particularly interested in embedded systems, electronics and technical design.
 
+In my free time, I work on Garry's Mod projects, Discord bots and occasionally experiment with hardware and software.
 
-<div align="center">
+## Interests
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:16343d,100:0d1117&height=180&section=header&text=PAULUANER&fontSize=50&fontColor=70c8cf&fontAlignY=38&desc=ELECTRICAL%20ENGINEERING%20%2F%20EMBEDDED%20SYSTEMS&descSize=15&descAlignY=65" width="100%" />
+- Electrical Engineering & Embedded Systems
+- Microcontrollers & Electronics
+- CAD & Technical Design
+- Garry's Mod & Discord Development
 
-<br>
+## Software & Tools
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1500&color=70C8CF&center=true&vCenter=true&width=600&lines=Connecting+hardware+and+software.;Learning.+Building.+Testing.;Electrical+Engineering+%26+Embedded+Systems" />
+Tools I use or am currently learning.
 
-</div>
+**Electronics & Automation**
 
-## 01 / About me
+![MATLAB](https://img.shields.io/badge/MATLAB-30363D?style=flat-square)
+![KiCad](https://img.shields.io/badge/KiCad-30363D?style=flat-square&logo=kicad&logoColor=white)
+![LTspice](https://img.shields.io/badge/LTspice-30363D?style=flat-square)
+![TIA Portal](https://img.shields.io/badge/TIA%20Portal-30363D?style=flat-square)
 
-Electrical Engineering student at Esslingen University of Applied Sciences, Germany.
+**CAD & Engineering**
 
-Interested in embedded systems, electronics, microcontrollers and the intersection of hardware and software.
+![AutoCAD](https://img.shields.io/badge/AutoCAD-30363D?style=flat-square&logo=autodesk&logoColor=white)
+![Rhino 3D](https://img.shields.io/badge/Rhino%203D-30363D?style=flat-square&logo=rhinoceros&logoColor=white)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-30363D?style=flat-square)
+![DDScad](https://img.shields.io/badge/DDScad-30363D?style=flat-square)
 
-```yaml
-profile:
-  degree: Electrical Engineering B.Eng.
-  university: Esslingen University of Applied Sciences
-  location: Germany
-  focus:
-    - Embedded Systems
-    - Electrical Engineering
-    - Hardware Development
-    - Firmware Development
-  status: Learning and building
-```
+**Graphics & 3D**
 
-## 02 / Technical interests
+![Photoshop](https://img.shields.io/badge/Photoshop-30363D?style=flat-square&logo=adobephotoshop&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-30363D?style=flat-square&logo=blender&logoColor=white)
 
-| Field | Focus |
-| :--- | :--- |
-| Embedded Systems | Microcontrollers & firmware |
-| Electrical Engineering | Analog & digital electronics |
-| Hardware Development | Circuit design & PCB development |
-| Software Development | Low-level programming |
-| Engineering Simulation | Circuit analysis & numerical computing |
+**Development**
 
-## 03 / Technologies & Tools
+![Lua](https://img.shields.io/badge/Lua-30363D?style=flat-square&logo=lua&logoColor=white)
+![Python](https://img.shields.io/badge/Python-30363D?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-30363D?style=flat-square&logo=git&logoColor=white)
+![Discord](https://img.shields.io/badge/Discord%20API-30363D?style=flat-square&logo=discord&logoColor=white)
 
-**Programming & Embedded Systems**
+## Side Projects
 
-<img src="https://skillicons.dev/icons?i=c,cpp,py,arduino&theme=dark" />
-
-**Engineering & Simulation**
-
-<img src="https://img.shields.io/badge/MATLAB-161B22?style=for-the-badge&logo=mathworks&logoColor=70C8CF" />
-<img src="https://img.shields.io/badge/KiCad-161B22?style=for-the-badge&logo=kicad&logoColor=70C8CF" />
-<img src="https://img.shields.io/badge/LTspice-161B22?style=for-the-badge&logo=analogdevices&logoColor=70C8CF" />
-
-**Development Environment**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
-
-## 04 / Current focus
-
-```c
-#include <stdio.h>
-
-int main(void)
-{
-    while (1)
-    {
-        learn();
-        design();
-        build();
-        test();
-        improve();
-    }
-
-    return 0;
-}
-```
-
-- Electrical engineering fundamentals
-- Microcontroller programming
-- Embedded software development
-- Circuit design and simulation
-- PCB development
-
-## 05 / GitHub statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pauluaner&show_icons=true&hide_border=true&bg_color=0d1117&title_color=70c8cf&icon_color=70c8cf&text_color=c9d1d9" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pauluaner&layout=compact&hide_border=true&bg_color=0d1117&title_color=70c8cf&text_color=c9d1d9" />
-
-<br>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pauluaner&bg_color=0d1117&color=70c8cf&line=70c8cf&point=ffffff&area=true&hide_border=true" />
-
-</div>
-
----
-
-<div align="center">
-
-<sub>ENGINEERING / ELECTRONICS / EMBEDDED SYSTEMS</sub>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=Pauluaner&color=16343d&style=flat-square&label=PROFILE+VIEWS" />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:16343d,100:0d1117&height=30&section=footer" width="100%" />
-
-</div>
+- Garry's Mod — server development, Lua scripting and custom content.
+- Discord — bots, community tools and automation.
